@@ -18,12 +18,9 @@
       "name": "Liquid/Nunjucks/Jekyll Tags",
       "scope": [
         "punctuation.output.jekyll",
-        "punctuation.tag.jekyll",
         "punctuation.frontmatter.jekyll",
         "punctuation.output.liquid",
-        "punctuation.tag.liquid",
-        "punctuation.output.njk",
-        "punctuation.tag.njk"
+        "punctuation.output.njk"
       ],
       "settings": {
         "foreground": "#D1D6DF"
@@ -565,10 +562,9 @@
       }
     },
     {
-      "name": "Markdown - Fenced Bode Block Variable",
+      "name": "Markdown - Fenced Code Block Variable",
       "scope": [
         "markup.raw.block.fenced.markdown",
-        "variable.language.fenced.markdown",
         "punctuation.section.class.end"
       ],
       "settings": {
@@ -666,7 +662,6 @@
         "markup.admonition.markdown punctuation.definition.table.vertical-line",
         "markup.admonition.markdown punctuation.definition.table.horizontal-line",
         "markup.admonition.markdown punctuation.definition.table.alignments",
-        "markup.admonition.markdown punctuation.definition.heading",
         "markup.admonition.markdown punctuation.definition.bold",
         "markup.admonition.markdown punctuation.definition.italic",
         "markup.admonition.markdown punctuation.definition.list_item",
@@ -708,7 +703,6 @@
         "markup.admonition.markdown.hint punctuation.definition.table.vertical-line",
         "markup.admonition.markdown.hint punctuation.definition.table.horizontal-line",
         "markup.admonition.markdown.hint punctuation.definition.table.alignments",
-        "markup.admonition.markdown.hint punctuation.definition.heading",
         "markup.admonition.markdown.hint punctuation.definition.bold",
         "markup.admonition.markdown.hint punctuation.definition.italic",
         "markup.admonition.markdown.hint punctuation.definition.list_item",
@@ -750,7 +744,6 @@
         "markup.admonition.markdown.warning punctuation.definition.table.vertical-line",
         "markup.admonition.markdown.warning punctuation.definition.table.horizontal-line",
         "markup.admonition.markdown.warning punctuation.definition.table.alignments",
-        "markup.admonition.markdown.warning punctuation.definition.heading",
         "markup.admonition.markdown.warning punctuation.definition.bold",
         "markup.admonition.markdown.warning punctuation.definition.italic",
         "markup.admonition.markdown.warning punctuation.definition.list_item",
@@ -792,7 +785,6 @@
         "markup.admonition.markdown.danger punctuation.definition.table.vertical-line",
         "markup.admonition.markdown.danger punctuation.definition.table.horizontal-line",
         "markup.admonition.markdown.danger punctuation.definition.table.alignments",
-        "markup.admonition.markdown.danger punctuation.definition.heading",
         "markup.admonition.markdown.danger punctuation.definition.bold",
         "markup.admonition.markdown.danger punctuation.definition.italic",
         "markup.admonition.markdown.danger punctuation.definition.list_item",
@@ -834,7 +826,6 @@
         "markup.admonition.markdown.attention punctuation.definition.table.vertical-line",
         "markup.admonition.markdown.attention punctuation.definition.table.horizontal-line",
         "markup.admonition.markdown.attention punctuation.definition.table.alignments",
-        "markup.admonition.markdown.attention punctuation.definition.heading",
         "markup.admonition.markdown.attention punctuation.definition.bold",
         "markup.admonition.markdown.attention punctuation.definition.italic",
         "markup.admonition.markdown.attention punctuation.definition.list_item",
