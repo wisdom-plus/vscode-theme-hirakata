@@ -34,6 +34,12 @@ To show a cyan border on tabs with unsaved changes, enable **Workbench › Edito
 
 Chat uses cyan for slash commands and edited filenames. In the Agents window, a cyan outline marks the focused input. Chat session indicators use cyan for work in progress, purple for unvisited sessions, and yellow when a session needs your input.
 
+## Terminal and debugging
+
+Terminal selections use cyan and search matches use yellow. Each bright ANSI color has a distinct shade.
+
+During debugging, a yellow border appears above the status bar. Yellow marks the current stack frame and cyan marks the frame selected for inspection. The Debug Console uses cyan for information, yellow for warnings, and red for errors.
+
 ## Color palette
 
 | Area | Color | Use |
@@ -45,10 +51,10 @@ Chat uses cyan for slash commands and edited filenames. In the Agents window, a 
 | Workbench | `#2C313D` | Editor widgets and inline chat |
 | Workbench | `#3A3E51` | Inactive tabs and chat bubbles |
 | Workbench | `#4B5362` | Selected list items and focused rows |
-| Syntax | `#788192` | Comments |
-| Syntax | `#5E81AC` | Function names |
+| Syntax | `#9CA6B7` | Comments |
+| Syntax | `#89B0D9` | Function names |
 | Syntax | `#A3BE8C` | Strings |
-| Syntax | `#B48EAD` | Keywords |
-| Syntax | `#D0836D` | Escape characters |
+| Syntax | `#9BA5E2` | Keywords |
+| Syntax | `#E29B85` | Escape characters |
 
 [Changelog](CHANGELOG.md) · [MIT License](LICENSE)

@@ -4,6 +4,18 @@ All notable changes to the "hirakata" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.4.0] - Unreleased
+
+### Added
+
+- Debugger colors for breakpoints, stepping, stack frames, variables, and console messages.
+- Type highlighting for Ruby modules, Go types, and TypeScript and TSX declarations.
+
+### Changed
+
+- Increased contrast for comments, function names, keywords, operators, and numbers.
+- Distinguished bright ANSI colors from their standard counterparts and highlighted terminal selections and search matches.
+
 ## [0.3.0]
 
 ### Added
