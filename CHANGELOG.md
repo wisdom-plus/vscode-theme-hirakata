@@ -4,6 +4,14 @@ All notable changes to the "hirakata" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.3.0]
+
+### Added
+
+- Chat bubbles, slash commands, session indicators, and inline chat colors.
+- Copilot edit previews and gutter indicators using the Git diff palette.
+- Agents window colors for panels, inputs, session buttons, badges, and feedback.
+
 ## [0.2.0]
 
 ### Added
