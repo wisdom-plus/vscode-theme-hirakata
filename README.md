@@ -1,6 +1,10 @@
 # hirakata
 
-A dark theme for Visual Studio Code with a blue-gray background and muted accents. Git diffs and Copilot edit previews share the same colors, so you can recognize additions and deletions in either view.
+hirakata is a dark theme for Visual Studio Code. Blue function names, green strings, and peach numbers stand out against a blue-gray background. Git diffs and Copilot edit previews use the same colors for additions and deletions.
+
+![TypeScript example showing the hirakata syntax colors on a blue-gray background.](images/typescript.png)
+
+*TypeScript preview rendered from the theme palette. Language extensions and editor settings can change the colors you see.*
 
 ## Installation
 

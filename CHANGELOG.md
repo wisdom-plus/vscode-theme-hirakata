@@ -4,6 +4,17 @@ All notable changes to the "hirakata" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.5.0]
+
+### Added
+
+- A new extension icon and a blue-gray Marketplace banner.
+- A TypeScript color preview at the top of the README.
+
+### Changed
+
+- Updated the Marketplace description and search keywords.
+
 ## [0.4.0]
 
 ### Added

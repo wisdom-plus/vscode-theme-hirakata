@@ -1,9 +1,9 @@
 {
   "name": "hirakata",
   "displayName": "hirakata",
-  "description": "The color theme is my line colors",
+  "description": "A blue-gray dark theme with soft syntax colors and matching highlights for Git diffs and Copilot edits.",
   "publisher": "wisdom",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "engines": {
     "vscode": "^1.95.0"
   },
@@ -12,9 +12,11 @@
     "url": "https://github.com/wisdom-plus/vscode-theme-hirakata"
   },
   "keywords": [
-    "theme",
-    "color",
-    "hirakata"
+    "hirakata",
+    "dark theme",
+    "blue-gray",
+    "git",
+    "copilot"
   ],
   "categories": [
     "Themes"
@@ -27,5 +29,10 @@
         "path": "./themes/hirakata-color-theme.json"
       }
     ]
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#2F3542",
+    "theme": "dark"
   }
 }
