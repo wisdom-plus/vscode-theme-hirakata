@@ -4,3 +4,8 @@
 vsc-extension-quickstart.md
 
 generated_images/**
+.github/**
+src/**
+scripts/**
+test/**
+CONTRIBUTING.md

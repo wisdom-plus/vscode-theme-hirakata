@@ -4,6 +4,12 @@ All notable changes to the "hirakata" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.0]
+
+- First stable release. The editor, terminal, and debugger retain the colors from 0.5.0.
+- Centralized the palette and removed duplicate syntax selectors.
+- Added automated contrast checks, package verification, and tag-based publishing.
+
 ## [0.5.0]
 
 ### Added
