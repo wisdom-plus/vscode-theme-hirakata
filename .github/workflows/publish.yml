@@ -1,0 +1,55 @@
+name: Verify and publish hirakata
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+env:
+  VSCE: '@vscode/vsce@4.0.2'
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - name: Check release tag and main history
+        if: github.ref_type == 'tag'
+        run: |
+          node scripts/check-release.mjs
+          git merge-base --is-ancestor HEAD refs/remotes/origin/main
+      - name: Run prepublish tests and package the theme
+        run: npx --yes "$VSCE" package --no-dependencies --githubBranch main --out hirakata.vsix
+      - uses: actions/upload-artifact@v6
+        with:
+          name: hirakata
+          path: hirakata.vsix
+          if-no-files-found: error
+
+  publish:
+    needs: verify
+    if: github.event_name == 'push' && github.ref_type == 'tag' && github.repository == 'wisdom-plus/vscode-theme-hirakata'
+    runs-on: ubuntu-latest
+    environment: marketplace
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v7
+        with:
+          name: hirakata
+      - name: Publish the verified VSIX
+        run: npx --yes "$VSCE" publish --oidc --packagePath hirakata.vsix
