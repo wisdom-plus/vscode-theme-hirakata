@@ -1,28 +1,54 @@
 # hirakata
 
-A Visual Studio Code theme
+A dark theme for Visual Studio Code with a blue-gray background and muted accents. Git diffs and Copilot edit previews share the same colors, so you can recognize additions and deletions in either view.
 
-## Screenshots
+## Installation
 
-## Color Palette
+Requires VS Code 1.95.0 or later.
 
-| Color&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Use |
-| ---------- | ------------------------------------------------------------ |
-| ![#2F3542](https://place-hold.it/15/2F3542/2F3542?text=+) `#2F3542` | Editor Background, Terminal Background |
-| ![#3A3E51](https://place-hold.it/15/3A3E51/3A3E51?text=+) `#3A3E51` | Sidebar Background, Line Highlight |
-| ![#BDC2CC](https://place-hold.it/15/BDC2CC/BDC2CC?text=+) `#BDC2CC` | Editor Foreground, Variables, Class Names |
-| ![#D1D6DF](https://place-hold.it/15/D1D6DF/D1D6DF?text=+) `#D1D6DF` | Markdown Text, HTML Text, Comments |
-| ![#788192](https://place-hold.it/15/788192/788192?text=+) `#788192` | Comments |
-| ![#5E81AC](https://place-hold.it/15/5E81AC/5E81AC?text=+) `#5E81AC` | Function Names, Object Properties, Terminal Blue |
-| ![#A3BE8C](https://place-hold.it/15/A3BE8C/A3BE8C?text=+) `#A3BE8C` | Strings, Terminal Green |
-| ![#EBCB8B](https://place-hold.it/15/EBCB8B/EBCB8B?text=+) `#EBCB8B` | Function Parameters, Terminal Yellow |
-| ![#B48EAD](https://place-hold.it/15/B48EAD/B48EAD?text=+) `#B48EAD` | Keywords, Storage Types, HTML Attributes |
-| ![#88C0D0](https://place-hold.it/15/88C0D0/88C0D0?text=+) `#88C0D0` | Language Support Functions, Terminal Cyan |
-| ![#D0836D](https://place-hold.it/15/D0836D/D0836D?text=+) `#D0836D` | Numbers, Constants, Escape Characters |
-| ![#C4757A](https://place-hold.it/15/C4757A/C4757A?text=+) `#C4757A` | Deleted Items |
-| ![#C5CAD6](https://place-hold.it/15/C5CAD6/C5CAD6?text=+) `#C5CAD6` | Variables, Markdown Headers |
-| ![#D57076](https://place-hold.it/15/D57076/D57076?text=+) `#D57076` | Invalid Items, Errors |
-| ![#63697B](https://place-hold.it/15/63697B/63697B?text=+) `#63697B` | Bracket Match Borders |
-| ![#404A5B](https://place-hold.it/15/404A5B/404A5B?text=+) `#404A5B` | Selection Background |
-| ![#2C313D](https://place-hold.it/15/2C313D/2C313D?text=+) `#2C313D` | Editor Widgets, Peek View Backgrounds |
-| ![#4B5362](https://place-hold.it/15/4B5362/4B5362?text=+) `#4B5362` | Highlight Backgrounds |
+1. Install [hirakata by wisdom](https://marketplace.visualstudio.com/items?itemName=wisdom.hirakata) from the Visual Studio Marketplace or run `code --install-extension wisdom.hirakata`.
+2. Open the Command Palette and run **Preferences: Color Theme**.
+3. Select **hirakata**.
+
+## Reviewing changes
+
+![Git file colors in the Explorer. Green for added, cyan for modified, red for deleted, yellow for conflicts, purple for renamed, and gray for ignored files.](images/git-palette.png)
+
+The Explorer uses these six colors for Git file status. Untracked files share the green used for added files. In the editor gutter, green, cyan, and red mark added, modified, and deleted lines.
+
+In the diff editor and Copilot edit previews, a light tint marks each changed line. A stronger tint highlights the exact text added or removed.
+
+![Diff color preview showing removed text in red and added text in green.](images/diff-preview.png)
+
+*Inline diff preview rendered from the hirakata theme colors.*
+
+To show a cyan border on tabs with unsaved changes, enable **Workbench › Editor: Highlight Modified Tabs** or add this setting to `settings.json`.
+
+```json
+{
+  "workbench.editor.highlightModifiedTabs": true
+}
+```
+
+## Chat and Agents
+
+Chat uses cyan for slash commands and edited filenames. In the Agents window, a cyan outline marks the focused input. Chat session indicators use cyan for work in progress, purple for unvisited sessions, and yellow when a session needs your input.
+
+## Color palette
+
+| Area | Color | Use |
+| --- | --- | --- |
+| Editor | `#2F3542` | Editor, sidebar, and terminal backgrounds |
+| Editor | `#BDC2CC` | Default text and active line number |
+| Editor | `#404A5B` | Text selection and tab hover |
+| Editor | `#63697B` | Matching bracket borders |
+| Workbench | `#2C313D` | Editor widgets and inline chat |
+| Workbench | `#3A3E51` | Inactive tabs and chat bubbles |
+| Workbench | `#4B5362` | Selected list items and focused rows |
+| Syntax | `#788192` | Comments |
+| Syntax | `#5E81AC` | Function names |
+| Syntax | `#A3BE8C` | Strings |
+| Syntax | `#B48EAD` | Keywords |
+| Syntax | `#D0836D` | Escape characters |
+
+[Changelog](CHANGELOG.md) · [MIT License](LICENSE)
