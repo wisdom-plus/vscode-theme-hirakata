@@ -3,7 +3,7 @@
   "displayName": "hirakata",
   "description": "A blue-gray dark theme with soft syntax colors and matching highlights for Git diffs and Copilot edits.",
   "publisher": "wisdom",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "engines": {
     "vscode": "^1.95.0"
   },

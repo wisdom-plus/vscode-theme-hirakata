@@ -4,6 +4,10 @@ All notable changes to the "hirakata" extension will be documented in this file.
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.1]
+
+- Fixed the release workflow by updating `@vscode/vsce` to 4.1.0. Theme colors are unchanged.
+
 ## [1.0.0]
 
 - First stable release. The editor, terminal, and debugger retain the colors from 0.5.0.
